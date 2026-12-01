@@ -1,13 +1,13 @@
 {
-  "version": "2026.12.1",
+  "version": "2026.12.1.1",
   "description": "KLIK.HUB macro pad configuration app",
   "homepage": "https://github.com/25im0047-commits/klik-hub",
   "license": "Proprietary",
-  "url": "https://github.com/25im0047-commits/klik-hub/releases/download/v2026.12.1/Deck-Studio-Windows.zip",
-  "hash": "a03937f6f942b1b913e7190cd045a69085fc6f832a3e51c6efac2c320b4ec9fd",
+  "url": "https://github.com/25im0047-commits/klik-hub/releases/download/v2026.12.1.1/KLIK-HUB-1.2-Windows.zip",
+  "hash": "35ba6befa6163cadfc5a118ce34b61594753eb54209f4e4582b841d338a7f8ec",
   "shortcuts": [
     [
-      "DeckStudio.exe",
+      "KLIK.HUB.exe",
       "KLIK.HUB"
     ]
   ]
