@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.1.1",
+  "version": "2026.12.1.2",
   "description": "KLIK.HUB macro pad configuration app",
   "homepage": "https://github.com/25im0047-commits/klik-hub",
   "license": "Proprietary",
-  "url": "https://github.com/25im0047-commits/klik-hub/releases/download/v2026.12.1.1/KLIK-HUB-1.2-Windows.zip",
-  "hash": "35ba6befa6163cadfc5a118ce34b61594753eb54209f4e4582b841d338a7f8ec",
+  "url": "https://github.com/25im0047-commits/klik-hub/releases/download/v2026.12.1.2/KLIK-HUB-1.6.7-Windows.zip",
+  "hash": "ce31733b2cccc1daf21051bd689d4cbfe050821dd847ceac32f750da50757c29",
   "shortcuts": [
     [
       "KLIK.HUB.exe",
