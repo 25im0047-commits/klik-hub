@@ -56,6 +56,46 @@ brew uninstall --cask klik-hub
 
 配布元の登録も外す場合は、続けて `brew untap 25im0047-commits/klik-hub` を実行してください。
 
-## Windows
+## Windows にインストールする
 
-[リリースページ](https://github.com/25im0047-commits/klik-hub/releases/latest)のWindows用ZIPを展開し、KLIK.HUB.exeを起動してください。
+通常の権限で Windows PowerShell を開きます。すでに Scoop を使っている場合は手順 2 から始めてください。
+
+1. 初めて Scoop を使う場合は、[Scoop 公式](https://scoop.sh/)の次のコマンドを順番に実行します。
+
+   ```powershell
+   Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
+   Invoke-RestMethod -Uri https://get.scoop.sh | Invoke-Expression
+   ```
+
+2. 配布元を登録し、インストールします。最初の行は Git が見つからないときだけインストールします。配布元の登録は初回だけです。
+
+   ```powershell
+   if (-not (Get-Command git -ErrorAction SilentlyContinue)) { scoop install git }
+   scoop bucket add klik https://github.com/25im0047-commits/klik-hub
+   scoop install klik/klik-hub
+   ```
+
+3. スタートメニューの「KLIK.HUB」を開きます。PowerShell からも起動できます。
+
+   ```powershell
+   & (Join-Path (scoop prefix klik-hub) 'KLIK.HUB.exe')
+   ```
+
+### Windows の更新と旧 ZIP 版からの移行
+
+Windows 版 v1.6.21 から、起動時に更新を自動確認します。新版があれば、割り当てを保存してから「更新して再起動」を押すと、Scoop が更新してアプリが開き直ります。「更新を確認」で再確認できます。
+
+旧 ZIP 版を使っている場合は、通知領域の KLIK.HUB を右クリックして「終了」を選び、上の手順で Scoop 版をインストールしてください。以後はスタートメニューから起動します。同じ Windows ユーザーなら、保存済みの設定を引き継ぎます。
+
+すでに Scoop で導入した場合、旧版からの初回更新は通知領域からアプリを終了し、以下を実行します。以後も同じ手順で手動更新できます。
+
+```powershell
+scoop update
+scoop update klik-hub
+```
+
+アンインストールする場合は KLIK.HUB を終了してから実行してください。
+
+```powershell
+scoop uninstall klik-hub
+```
